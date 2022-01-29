@@ -1,1 +1,1 @@
-Binary bot pro free download 2021 - Digits Over Under Bot Binary bot pro free download 2021 - Digits Over Under Bot Binary bot pro free download 2021 - Digits Over Under Bot https://www.freebinarybots.com/2021/09/binary-bot-pro-free-download-2021.html
+Binary bot pro free download 2021 - Digits Over Under Bot Binary bot pro free download 2021 - Digits Over Under Bot Binary bot pro free download 2021 - Digits Over Under Bot https://www.binarybotfree.com/2022/01/best-binary-bot-free-download-2022.html

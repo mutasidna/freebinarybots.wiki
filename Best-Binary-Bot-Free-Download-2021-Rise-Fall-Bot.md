@@ -1,3 +1,0 @@
-Binary.com,bot, robot, ea, binary robot, binary bot, binary.com bot, binary.com free bot, binary.com bot 2021, binary.com bot no loss, binary.com bot free download, binary bot free download 2020, binary bot no martingale free, binary bot martingale, binary bot free download, binary option, binary option bot, binary option bot free, binary.com free bot 2020 
-
-https://binarybotfree.com/2022/03/10/best-binary-bot-free-downloads-2022/
